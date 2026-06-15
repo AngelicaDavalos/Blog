@@ -1,0 +1,41 @@
+p{
+    color: darkorchid;
+}
+.header{
+    background-color: rgb(144, 144, 219);
+
+    height: 80px;
+}
+.header:hover{
+          background-color: blueviolet;
+          color: pink;
+}
+
+
+.white-text{
+    color: antiquewhite;
+
+}
+#nav ul{
+    list-style: none;
+}
+#nav{
+    border-bottom: 1px solid black;
+}
+h2,h3{
+    color: rgb(54, 20, 87);
+    font-family: 'Courier New', Courier, monospace;
+}
+aside{
+    background-color: aqua;
+    
+
+    min-height: 300px;
+}
+aside:hover{
+    background-color
+    
+    
+    
+    : cadetblue;
+}

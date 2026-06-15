@@ -1,0 +1,89 @@
+body{
+    background-color: #fdf7ff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HEADER */
+.header{
+    background: linear-gradient(135deg,#cdb4db,#bde0fe);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header:hover{
+    background: linear-gradient(135deg,#b8c0ff,#ffc8dd);
+}
+
+/* NAV */
+#nav{
+    background-color: #ffc8dd;
+}
+
+#nav a{
+    color: #5a189a;
+    font-weight: 600;
+}
+
+/* TITULOS */
+h2,h3{
+    color: #6d597a;
+    font-weight: bold;
+}
+
+/* PARRAFOS */
+p{
+    color: #555;
+}
+
+/* SECCIONES */
+section{
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08);
+}
+
+/* TARJETAS DE SERVICIOS */
+.card{
+    border: none;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+/* ASIDE */
+aside{
+    background-color: #d8f3dc;
+    min-height: 300px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+aside:hover{
+    background-color: #b7e4c7;
+}
+
+/* MAPA */
+iframe{
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* FORMULARIO */
+.form-control{
+    border-radius: 10px;
+}
+
+.btn-custom{
+    background-color: #cdb4db;
+    color: white;
+}
+
+.btn-custom:hover{
+    background-color: #b8c0ff;
+}
